@@ -1,0 +1,19 @@
+.flex-container{
+  display: flex;
+  justify-content: space-around;
+  background: lightblue;
+  padding: 15px;
+}
+.box{
+  background: lightyellow;
+  color: red;
+  padding: 10px;
+  margin: 10px;
+}
+/*Media Queries*/
+@Media (max-width :600px){
+  body{background: silver;)}
+  .flex-container{flex-direction: column;}
+}
+  
+  
